@@ -1,0 +1,15 @@
+SPARK-SOULS BASS PORTAL
+
+1. Install Node.js 22 LTS.
+2. Extract this folder.
+3. Open PowerShell in this folder.
+4. Copy .env.example to .env and change JWT_SECRET, FOUNDER_EMAIL and FOUNDER_PASSWORD.
+5. Run: npm install
+6. Run: npm run admin:create
+7. Run: npm run dev
+8. Open: http://localhost:5173
+9. Founder console: http://localhost:5173/admin
+
+Full instructions and important pre-launch safeguards are in README.md and docs/GO-LIVE-CHECKLIST.md.
+
+This is a local MVP. It does not send emails automatically and should not be opened to unrestricted public recruitment until the go-live checklist is completed.
