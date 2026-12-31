@@ -181,3 +181,7 @@ Then run `npm start` behind a properly configured HTTPS reverse proxy or hosting
 8. Have the recruitment rubric independently reviewed for relevance, accessibility and fairness before using it to select people.
 9. Sign clear contribution, confidentiality and IP agreements before inviting people to work on proprietary research.
 10. Do not collect patient-identifiable information or controlled genomic data in this first portal.
+
+
+hehehagimaru
+SamosaChatni@1234
